@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Chloe Chan — Marketing, insights & stories</title>
-<meta name="description" content="Chloe Chan — MSc Marketing candidate in Hong Kong. Digital campaigns, consumer insights, brand strategy and analytics.">
+<title>Alice Chan — Marketing, insights & stories</title>
+<meta name="description" content="Alice Chan — MSc Marketing candidate in Hong Kong. Digital campaigns, consumer insights, brand strategy and analytics.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
@@ -201,7 +201,7 @@ footer{border-top:1px solid var(--line);padding:24px 0;font-size:12px;color:var(
 
 <nav class="nav" id="nav">
   <div class="nav-in">
-    <a href="#top" class="logo">CHLOE<span>.</span></a>
+    <a href="#top" class="logo">ALICE<span>.</span></a>
     <div class="nav-links" id="navLinks">
       <a href="#about">About</a>
       <a href="#work">Work</a>
@@ -219,12 +219,12 @@ footer{border-top:1px solid var(--line);padding:24px 0;font-size:12px;color:var(
     <div class="hero-top">
       <div>
         <span class="eyebrow reveal">Marketing · insights · stories</span>
-        <h1 class="reveal"><span class="line">CHLOE</span><span class="line">CHAN<em>.</em></span></h1>
+        <h1 class="reveal"><span class="line">ALICE</span><span class="line">CHAN<em>.</em></span></h1>
         <p class="hero-sub reveal"><strong>I turn customer data into campaigns people actually feel.</strong> MSc Marketing candidate in Hong Kong, working across beauty, banking and advertising.</p>
       </div>
       <div class="hero-art reveal" aria-hidden="true">
         <div class="ring"></div><div class="ring"></div>
-        <div class="blob"><img src="chloe.png" alt="Portrait of Chloe Chan"></div>
+        <div class="blob"><img src="chloe.png" alt="Portrait of Alice Chan"></div>
         <span class="tag t1">Hong Kong SAR</span>
         <span class="tag t2">Gen Z · always curious</span>
       </div>
@@ -251,7 +251,7 @@ footer{border-top:1px solid var(--line);padding:24px 0;font-size:12px;color:var(
     <div class="about-copy reveal">
       <span class="eyebrow">01 / Hello</span>
       <h2 class="sec">Part analyst,<br>part storyteller.</h2>
-      <p style="margin-top:26px">I'm Chloe — a marketing postgraduate with academic training at <b>The University of Hong Kong</b> and <b>HKUST</b>. I've worked across digital campaigns, consumer research, social strategy and marketing analytics in beauty, banking and advertising.</p>
+      <p style="margin-top:26px">I'm Alice — a marketing postgraduate with academic training at <b>The University of Hong Kong</b> and <b>HKUST</b>. I've worked across digital campaigns, consumer research, social strategy and marketing analytics in beauty, banking and advertising.</p>
       <p>My sweet spot is the space between the spreadsheet and the story: finding the insight in the data, then turning it into something a real person wants to click, save or share.</p>
       <a href="#work" class="btn">See selected work ↗</a>
     </div>
@@ -406,8 +406,8 @@ footer{border-top:1px solid var(--line);padding:24px 0;font-size:12px;color:var(
     <h2 style="margin-top:16px">Let's make<br><span>something good.</span></h2>
     <p>Always up for a conversation about brands, insights, content — or a good flat white. Drop me a line.</p>
     <div class="contact-links">
-      <a class="primary" href="mailto:chloe.chan.marketing@hku.com">Email me ↗</a>
-      <a href="https://linkedin.com/in/chloe-chan-marketing-demo" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="primary" href="mailto:alice.chan.marketing@hku.com">Email me ↗</a>
+      <a href="https://linkedin.com/in/alice-chan-marketing-demo" target="_blank" rel="noopener">LinkedIn ↗</a>
       <a href="tel:+85251234567">+852 5123 4567</a>
     </div>
   </div>
@@ -415,8 +415,8 @@ footer{border-top:1px solid var(--line);padding:24px 0;font-size:12px;color:var(
 
 <footer>
   <div class="wrap" style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;width:100%">
-    <span>© 2026 Chloe Chan. Built with curiosity.</span>
-    <span>Hong Kong SAR · chloe.chan.marketing@hku.com</span>
+    <span>© 2026 Alice Chan. Built with curiosity.</span>
+    <span>Hong Kong SAR · alice.chan.marketing@hku.com</span>
   </div>
 </footer>
 
